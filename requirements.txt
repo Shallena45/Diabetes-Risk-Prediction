@@ -1,21 +1,9 @@
-
-# Data manipulation
 pandas
 numpy
-
-# Data visualization
 matplotlib
 seaborn
-
-# Machine learning
-scikit-learn
+scikit-learn==1.6.1
 imbalanced-learn
-
-# Model saving and loading
 joblib
-
-# Web application
 streamlit
-
-# Notebook support
 jupyter
