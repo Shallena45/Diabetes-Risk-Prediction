@@ -258,3 +258,69 @@ This application is developed for educational and research purposes only. It is 
 3. Isnan, Elwirehardja and Pardamean (2024). Research on data preprocessing techniques for diabetes prediction.
 4. Pima Indians Diabetes Dataset – [OpenML](https://www.openml.org/d/37).
 
+
+Diabetes-Risk-Prediction/
+│
+├── app/
+│   ├── app.py
+│   └── README.md
+│
+├── data/
+│   └── README.md
+│
+├── models/
+│   ├── diabetes_risk_model.joblib
+│   └── README.md
+│
+├── notebooks/
+│   ├── Diabetes_Risk_Prediction_Complete_Updated.ipynb
+│   └── README.md
+│
+├── reports/
+│   ├── Diabetes_Risk_Prediction_Proposal.pdf
+│   └── README.md
+│
+├── src/
+│   ├── preprocessing.py
+│   └── README.md
+│
+├── .gitignore
+├── requirements.txt
+└── README.md
+
+
+
+## Web Application
+
+The project includes a Streamlit web application that allows users to enter patient health indicators and receive a machine-learning-based diabetes risk estimate.
+
+### Application Features
+- Eight patient input indicators.
+- Input validation.
+- Missing-value handling.
+- Diabetes probability estimation.
+- Low Risk and High Risk classification.
+- Prediction history.
+
+### Running the Application
+
+Install the required dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Launch the application:
+
+```bash
+streamlit run app/app.py
+```
+
+### Model Details
+- Model: Scikit-learn Pipeline
+- Scikit-learn version: 1.6.1
+- Prediction threshold: 0.25
+- Dataset: Pima Indians Diabetes Dataset
+
+### Disclaimer
+This project is intended for academic research and educational purposes only. It is not a medical diagnostic tool.
